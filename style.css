@@ -1,0 +1,29 @@
+body {
+    background-color: pink;
+    color: #010101
+}
+
+h2{
+    background-color: rgb(199, 199, 237);
+    padding: 3em 0em 5em 1em;
+    margin: 5em;
+}
+
+#thisParticularLi {
+    text-decoration: underline;
+}
+
+#container {
+    background-color: seagreen;
+    display: flex;
+    flex-direction:row;
+    justify-content: space-around;
+
+}
+
+.box {
+    width:150px;
+    height:150px;
+    background-color: pink;
+    border: solid 3px white;
+}
